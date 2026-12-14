@@ -7,10 +7,7 @@ function CourseDetails() {
   const navigate = useNavigate();
   const [course, setCourse] = useState(null);
   const [notFound, setNotFound] = useState(false);
-  const filtered = courses.filter((c) =>
-  c.title.toLowerCase().includes(search.toLowerCase())
-);
-
+  
   useEffect(() => {
   fetch(`${API}/${id}`)
     .then((res) => {

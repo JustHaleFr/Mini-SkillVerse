@@ -4,7 +4,10 @@ import API from "../api";
 
 function Courses() {
   const [courses, setCourses] = useState([]);
-  const [search, setSearch] = useState(""); // Bonus
+  const [search, setSearch] = useState(""); 
+  const filtered = courses.filter((c) =>
+  c.title.toLowerCase().includes(search.toLowerCase())
+);
 
   useEffect(() => {
   fetch(API)
