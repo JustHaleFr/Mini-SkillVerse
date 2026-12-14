@@ -29,8 +29,8 @@ function AddCourse() {
       <input name="instructor" placeholder="Instructor Name" onChange={handleChange} />
       <textarea name="description" placeholder="Description" onChange={handleChange} />
       <input name="price" type="number" placeholder="Price" onChange={handleChange} />
-      <input name="image" placeholder="Image URL" onChange={handleChange} />
-      <input name="video" placeholder="YouTube Video URL" onChange={handleChange} />
+      <input name="image" type="url" placeholder="Image URL" onChange={handleChange} />
+      <input name="video" type="url" placeholder="YouTube Video URL" onChange={handleChange} />
       <button className="btn" type="submit">Add Course</button>
     </form>
   );

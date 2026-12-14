@@ -31,7 +31,10 @@ function CourseDetails() {
   if (!course) return <p>Loading...</p>;
 
   // بيحول لينك يوتيوب العادي للينك ينفع يتعرض جوه iframe
-  const videoLink = course.video ? course.video.replace("watch?v=", "embed/") : "";
+  let videoLink = "";
+if (course.video && course.video.includes("youtube.com/watch?v=")) {
+  videoLink = course.video.replace("watch?v=", "embed/");
+}
 
   return (
     <div className="details">
