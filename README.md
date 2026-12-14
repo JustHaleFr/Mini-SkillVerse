@@ -15,7 +15,7 @@ It's built with the MERN stack: MongoDB, Express, React and Node.js.
 So it covers Create, Read and Delete from CRUD. We didn't add Update/Edit.
 
 ## Design
-We used one color scheme (indigo and white) on every page so the site looks matching and simple.
+We used one color scheme (Blue and white) on every page so the site looks matching and simple.
 The home page, the course cards and the details page use images, and the details page shows a YouTube video.
 There is a navbar on every page, a "Browse Courses" button on the home page, and a "View" button on each course card, so it's easy to move between pages.
 
