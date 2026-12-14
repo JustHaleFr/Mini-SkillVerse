@@ -136,6 +136,4 @@ If the courses don't show up, try http://localhost:4000/api/courses. If you see 
 - Delete doesn't ask "are you sure?"
 - Could add categories, ratings, or a favorites list
 
-## Author
-Name: 
 Course: WEBD223
