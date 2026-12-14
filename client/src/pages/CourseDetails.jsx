@@ -41,7 +41,7 @@ if (course.video && course.video.includes("youtube.com/watch?v=")) {
       {videoLink ? (
         <iframe src={videoLink} title={course.title} allowFullScreen></iframe>
       ) : (
-        <img src={course.image} alt={course.title} />
+        <img src={course.image || "https://placehold.co/600x400/4f46e5/white?text=No+Image"} alt={course.title} />
       )}
       <div>
         <h1>{course.title}</h1>
